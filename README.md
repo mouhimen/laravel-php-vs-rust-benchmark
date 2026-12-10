@@ -4,6 +4,12 @@ The **same tiny JSON API** built twice, once with **Laravel PHP 13** and once wi
 
 Made for the Take Away Supports video *Laravel PHP vs Laravel Rust* by **Abd Almouhimen Shamout** ([mouhimen.dev](https://mouhimen.dev)).
 
+## Watch and read
+
+- 🎬 **Video:** *Laravel PHP vs Rust: Which Is Faster? (Real Benchmark)* in the [Laravel & PHP APIs playlist](https://www.youtube.com/playlist?list=PLYdpn7kZJ_gE) on YouTube (out Fri 11 Dec 2026)
+- 📝 **Full written guide:** [Laravel PHP vs Laravel Rust: Real Benchmark Results](https://mouhimen.dev/2026/12/11/laravel-php-vs-rust/) on mouhimen.dev
+- 📺 **Channel:** [Take Away Supports](https://www.youtube.com/@TakeAwaySupports), with weekly practical IT fixes and hands-on tutorials
+
 ## What is tested
 
 Both apps expose identical endpoints and return identical JSON:
