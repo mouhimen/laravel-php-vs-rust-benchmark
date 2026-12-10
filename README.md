@@ -44,7 +44,16 @@ Linux/macOS: start PHP on :8000 and Rust on :8001, then run `scripts/linux/bench
 
 ## Results
 
-See [`results/summary.md`](results/summary.md) for the numbers measured on the video's machine. Your numbers will differ with your hardware; the ratio is what matters.
+Measured on the video's PC (Ryzen 7 7735HS, 16 threads, Windows 11), 50 connections, 20 s per run. Full table: [`results/summary.md`](results/summary.md).
+
+| Endpoint | Laravel PHP | Laravel Rust | Rust vs PHP |
+|---|---:|---:|---:|
+| `/api/hello` | 1,027 req/s | 63,064 req/s | **61x** |
+| `/api/posts` (SQLite) | 873 req/s | 21,934 req/s | **25x** |
+| `/api/compute` (CPU) | 413 req/s | 10,926 req/s | **26.5x** |
+| Peak RAM under load | ~880 MB (16 workers) | ~35 MB | |
+
+Your numbers will differ with your hardware and OS (PHP on Linux with php-fpm usually does better than nginx + php-cgi on Windows); the ratio is what matters.
 
 ## Read the numbers honestly
 

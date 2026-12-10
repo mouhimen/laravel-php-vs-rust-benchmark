@@ -1586,6 +1586,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "laravel-rust-benchmark"
+version = "0.1.0"
+dependencies = [
+ "laravel-rust",
+ "mimalloc",
+ "serde",
+ "serde_json",
+ "thiserror",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
 name = "laravel-rust-cache"
 version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2040,19 +2053,6 @@ dependencies = [
  "tokio",
  "ulid",
  "uuid",
-]
-
-[[package]]
-name = "laravel-rust-skeleton"
-version = "0.1.0"
-dependencies = [
- "laravel-rust",
- "mimalloc",
- "serde",
- "serde_json",
- "thiserror",
- "tokio",
- "tracing",
 ]
 
 [[package]]
