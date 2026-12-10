@@ -1,0 +1,4 @@
+scripts/windows/nginx/logs/
+scripts/windows/nginx/temp/
+scripts/windows/nginx/conf/nginx.conf
+results/raw/

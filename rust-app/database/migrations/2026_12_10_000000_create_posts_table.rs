@@ -1,0 +1,14 @@
+use laravel::db::Transaction;
+
+pub async fn migrate(tx: &mut Transaction<'_>) -> laravel::Result<()> {
+    tx.schema()
+        .create("posts", |table| {
+            table.id();
+            table.string("title");
+            table.string("author");
+            table.text("body");
+            table.integer("views");
+            table.timestamps();
+        })
+        .await
+}
