@@ -6,7 +6,7 @@ Made for the Take Away Supports video *Laravel PHP vs Laravel Rust* by **Abd Alm
 
 ## Watch and read
 
-- 🎬 **Video:** *Laravel PHP vs Rust: Which Is Faster? (Real Benchmark)* in the [Laravel & PHP APIs playlist](https://www.youtube.com/playlist?list=PLYdpn7kZJ_gE) on YouTube (out Fri 11 Dec 2026)
+- 🎬 **Video:** [Laravel PHP vs Rust: Which Is Faster? (Real Benchmark)](https://youtu.be/2w1MheyJihE), part of the [Laravel & PHP APIs playlist](https://www.youtube.com/playlist?list=PLYdpn7kZJ_gE)
 - 📝 **Full written guide:** [Laravel PHP vs Laravel Rust: Real Benchmark Results](https://mouhimen.dev/2026/12/11/laravel-php-vs-rust/) on mouhimen.dev
 - 📺 **Channel:** [Take Away Supports](https://www.youtube.com/@TakeAwaySupports), with weekly practical IT fixes and hands-on tutorials
 
